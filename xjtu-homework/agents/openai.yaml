@@ -1,3 +1,7 @@
 interface:
   display_name: "XJTU 作业助手"
-  short_description: "各课程按章节学习、习题OCR确认、学生版解答及讲解"
+  short_description: "各课程详细OCR确认、学生版解答、SVG绘图与逐图手抄指导"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
